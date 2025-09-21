@@ -1,0 +1,38 @@
+
+CREATE DATABASE college;
+CREATE DATABASE IF NOT EXISTS college;
+
+CREATE DATABASE temp2;
+
+DROP DATABASE temp;
+DROP DATABASE IF EXISTS company;
+
+USE college;
+
+CREATE TABLE students (
+id INT PRIMARY KEY,
+name VARCHAR(50) , 
+age INT NOT NULL
+);
+INSERT INTO students VALUES (1 ,'ASHISH', 22);
+INSERT INTO students VALUES (2 ,'KESHAV', 23);
+INSERT INTO students VALUES (3 ,'RAVI', 30);
+INSERT INTO students VALUES (4 ,'KANAK', 12);
+INSERT INTO students VALUES (5 ,'SHIVANI', 6);
+INSERT INTO students VALUES (6 ,'ADITYA', 4);
+
+SELECT * FROM students;
+
+SHOW DATABASES;
+USE college;
+SHOW TABLES;
+
+INSERT INTO students 
+(id , name , age)
+VALUES
+(7 ,'SYAN' ,88000),
+(8 ,'SUHANI' ,98000),
+(9 ,'SONU' ,82000),
+(10 ,'AADYA' ,128000);
+
+
